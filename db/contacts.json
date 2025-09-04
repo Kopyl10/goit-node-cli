@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "id": "fd64b660-11e6-442d-94ec-07c6e68addb6",
+    "name": "Mango",
+    "email": "mango@gmail.com",
+    "phone": "322-22-22"
+  }
+]
