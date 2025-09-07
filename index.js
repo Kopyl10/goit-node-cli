@@ -30,8 +30,8 @@ async function invokeAction({ action, id, name, email, phone }) {
         break;
       }
       case "add": {
-        const newContact = await addContact(name, email, phone);
-        console.log(newContact);
+        const created = await addContact(name, email, phone);
+        console.log(created);
         break;
       }
       case "remove": {
@@ -40,7 +40,7 @@ async function invokeAction({ action, id, name, email, phone }) {
         break;
       }
       default:
-        console.warn("Unknown action type. Use: list|get|add|remove");
+        console.warn("Unknown action. Use: list|get|add|remove");
     }
   } catch (err) {
     console.error("Error:", err.message);

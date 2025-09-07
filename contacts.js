@@ -22,17 +22,16 @@ async function getContactById(contactId) {
   const id = String(contactId);
   return contacts.find((c) => String(c.id) === id) || null;
 }
-
 async function removeContact(contactId) {
   const contacts = await readContacts();
   const id = String(contactId);
   const idx = contacts.findIndex((c) => String(c.id) === id);
   if (idx === -1) return null;
+
   const [removed] = contacts.splice(idx, 1);
   await writeContacts(contacts);
   return removed;
 }
-
 async function addContact(name, email, phone) {
   const contacts = await readContacts();
   const newContact = { id: randomUUID(), name, email, phone };
